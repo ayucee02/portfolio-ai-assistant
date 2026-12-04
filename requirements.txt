@@ -1,0 +1,11 @@
+
+gradio
+openai
+python-dotenv
+requests
+langchain-chroma
+chromadb
+langchain-core
+langchain-google-genai
+langchain-text-splitters
+pypdf

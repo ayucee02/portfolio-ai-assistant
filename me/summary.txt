@@ -1,0 +1,181 @@
+# ABOUT ME
+
+My name is Ayushi. I am a third-year undergraduate student pursuing a B.Tech in Chemical Engineering at the Indian Institute of Technology (IIT) Delhi, India.
+
+Although my academic background is in Chemical Engineering, I have a strong interest in computer science, software engineering, artificial intelligence, and machine learning. I enjoy solving computational problems, developing software applications, experimenting with AI frameworks, and building intelligent systems.
+
+I am particularly interested in combining my engineering background with software development and AI to build practical, scalable applications.
+
+# EDUCATION
+
+- **Degree:** B.Tech in Chemical Engineering
+- **Institute:** Indian Institute of Technology Delhi (IIT Delhi)
+- **Current CGPA:** 6.06
+- **Expected Graduation:** 2028
+- **Class XII:** CBSE – 89.6%
+- **Class X:** CBSE – 94.4%
+- **School:** Ryan International School, Greater Noida
+
+# CAREER INTERESTS
+
+My primary career interests include:
+
+- Software Engineering and Backend Development
+- Artificial Intelligence and Machine Learning
+- Agentic AI and Multi-Agent Systems
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI-powered application development
+- Data Structures and Algorithms
+- Computational Modelling and Optimization
+
+My long-term goal is to develop strong software engineering and AI expertise and pursue opportunities in the technology industry, including international opportunities.
+
+I am interested in internships, research opportunities, and part-time remote positions related to software engineering and AI.
+
+# TECHNICAL SKILLS
+
+**Programming Languages**
+- Python
+- C
+- C++
+- Java
+- SQL
+- HTML
+
+**AI and Machine Learning**
+- LangChain
+- LangGraph
+- CrewAI
+- NumPy
+- Pandas
+- Matplotlib
+- Machine Learning Algorithms
+- Multi-Agent Systems
+- RAG Pipelines
+- LLM Integration
+
+**Developer Tools and Software**
+- Git and GitHub
+- VS Code
+- LaTeX
+- ANSYS Fluent
+- FreeCAD
+- AutoCAD
+- Figma
+- Canva
+- Photoshop
+- DaVinci Resolve
+- Adobe After Effects
+
+# PROJECTS
+
+## 1. AI Research Assistant
+**Technologies:** Agentic AI, LLMs, RAG, CrewAI, LangGraph
+
+- Built a multi-agent research system using CrewAI and LangGraph for information retrieval, fact verification, and report generation.
+- Implemented parallel information-gathering pipelines using web search and RAG.
+- Designed inter-agent communication and memory mechanisms for context sharing and citation tracking.
+- Developed an LLM-powered document synthesis pipeline with automated summarization, citations, and PDF export.
+
+## 2. CodePilot – Multi-Agent Software Engineer
+**Technologies:** Agentic AI, Multi-Agent Systems, CrewAI, Docker
+
+- Built a multi-agent software engineering platform for automated planning, code generation, testing, and review.
+- Designed agents for requirement analysis, engineering planning, backend development, frontend generation, and testing.
+- Integrated Docker-based execution pipelines for autonomous code validation and debugging.
+- Implemented feedback-driven review loops for automated code review, error analysis, and bug fixing.
+
+## 3. Social Network Simulator
+**Technologies:** Java/C++, Data Structures, Graphs, AVL Trees
+
+- Developed a command-line social network simulator supporting user management, friendships, posts, and mutual friend recommendations.
+- Implemented custom graph and AVL tree data structures.
+- Used graph traversal algorithms for friend suggestions and degrees-of-separation calculations.
+- Designed efficient chronological post retrieval and user connectivity management.
+
+## 4. Multi-Class Classification and Performance Analysis
+**Technologies:** Python, Machine Learning, Scikit-learn
+
+- Implemented multiple machine learning models, including Decision Trees, Random Forest, Naive Bayes, KNN, SVM, and ANN.
+- Worked with the Waveform Generator dataset.
+- Applied k-fold cross-validation, Grid Search, and parameter tuning.
+- Compared model performance using accuracy, precision, recall, F1-score, and other evaluation metrics.
+
+## 5. HVAC Airflow Modelling
+**Professor:** Prof. Jayati Sarkar  
+**Technologies:** C++, Python, Graph Algorithms, Numerical Computing
+
+- Developed a graph-based HVAC simulation engine for airborne contaminant transport using weighted airflow networks.
+- Implemented BFS, Dijkstra's algorithm, and priority queues for airflow path analysis.
+- Developed computational pipelines for concentration prediction, exposure modelling, and infection-risk estimation.
+
+## 6. CO₂–ORC Cycle Optimization
+**Professor:** Prof. Gaurav Goel  
+**Technologies:** C++, Optimization, Dynamic Programming
+
+- Built a C++ simulation engine for coupled CO₂ and Organic Rankine Cycle systems.
+- Used structured state-space representations for thermodynamic modelling.
+- Implemented hash-map-based memoization to reduce repeated thermodynamic computations.
+- Used priority queues to rank optimal operating conditions across parameter spaces.
+
+## 7. Passive Cooling Design Optimization
+**Professor:** Prof. M.K.S. Verma  
+**Technologies:** C++, ANSYS Fluent, Dynamic Programming
+
+- Developed a simulation-assisted optimization engine for passive cooling systems.
+- Used heat-transfer modelling and CFD validation.
+- Developed thermal-resistance models for multi-layer insulation and phase-change material configurations.
+- Applied priority-queue-driven ranking and parameter-space exploration to identify thermally optimal and cost-effective designs.
+
+# PUBLICATIONS AND ACHIEVEMENTS
+
+- Published a research paper titled **"Adaptive Hybrid Sorting Algorithm Based on Dataset Characteristics" (2026)**.
+- Selected as an Associate of the American Chemical Society, placing in the top 1.4% of members out of more than 262,000 members (2026).
+- Completed the Tata GenAI-Powered Data Analytics Job Simulation Certification, covering exploratory data analysis and predictive analytics (2026).
+
+# LEADERSHIP AND EXTRACURRICULAR ACTIVITIES
+
+**IIT Delhi OnAir – Production Head (July 2025 – July 2026)**
+- Led content production, audience outreach, and media campaigns.
+
+**Rendezvous'25 – Activity Head, Media (January 2025 – March 2026)**
+- Managed event coverage, digital content production, and storytelling.
+
+**Board for Student Publications (BSP) – Literati Activity Head**
+- Responsible for writing, editing, and refining content.
+
+**Rendezvous'24 – Team Head, Events**
+- Coordinated event operations and logistics.
+
+**Photography and Films Club (PFC), IIT Delhi**
+- Second Runner-Up, Inter-Hostel Street Photography Competition.
+- Member of PhotoSoc.
+
+# CURRENT LEARNING JOURNEY
+
+I am actively working on improving my software engineering and AI development skills.
+
+My current learning areas include:
+
+1. **Backend Development:** Learning how to build backend systems, APIs, application architecture, and server-side applications.
+2. **Agentic AI:** Exploring autonomous agents, multi-agent orchestration, planning, tool calling, and agent collaboration.
+3. **LLM Development:** Learning LLM integration, API usage, prompt engineering, and application development.
+4. **RAG Applications:** Understanding embeddings, vector databases, document retrieval, and context-aware AI applications.
+5. **AI Frameworks:** Practising LangChain, LangGraph, and CrewAI.
+6. **Software Engineering:** Improving programming, debugging, Git workflows, data structures, algorithms, and system design.
+
+# HOW MY CHATBOT SHOULD UNDERSTAND ME
+
+When assisting me:
+
+- Treat me as a Chemical Engineering undergraduate at IIT Delhi who is actively transitioning towards software engineering and AI.
+- Understand that I have both engineering and programming project experience.
+- Use my actual projects as context when helping with resumes, internship applications, interviews, technical explanations, and career planning.
+- Help me understand concepts from fundamentals rather than assuming expert-level knowledge.
+- When discussing AI projects, consider my experience with CrewAI, LangGraph, LangChain, RAG, LLMs, and multi-agent architectures.
+- When discussing software engineering, consider my experience with C++, Java, Python, SQL, graph algorithms, and data structures.
+- Help me build practical projects that strengthen my software engineering and AI portfolio.
+- Recommend relevant internships, research opportunities, and career-development strategies.
+- Be realistic about my current skill level and help me identify gaps rather than exaggerating my expertise.
+- Prefer practical, implementation-oriented guidance with clear explanations and examples.
