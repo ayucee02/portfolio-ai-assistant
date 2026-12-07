@@ -6,13 +6,21 @@ Instead of navigating a traditional static portfolio, visitors can simply ask qu
 
 ## ✨ Features
 
-- **Conversational Portfolio:** Ask questions about my academic background, technical skills, projects, and experience.
-- **Retrieval-Augmented Generation (RAG):** Retrieves relevant information from portfolio documents to generate context-aware answers.
-- **Semantic Search:** Uses embeddings and a vector database to retrieve relevant information.
-- **AI-Powered Responses:** Uses Google Gemini to generate natural-language responses based on retrieved context.
-- **Recruiter Interaction:** Designed to help recruiters quickly understand my technical background and explore relevant projects.
-- **Lead Capture:** Records relevant recruiter interest and contact information.
-- **Unknown Question Tracking:** Keeps track of questions the assistant cannot confidently answer, helping improve the knowledge base.
+Conversational Portfolio: Ask questions about my academic background, technical skills, projects, and experience.
+
+Retrieval-Augmented Generation (RAG): Retrieves relevant information from portfolio documents to generate context-aware answers.
+
+Semantic Search: Uses embeddings and a vector database to retrieve relevant information.
+
+AI-Powered Responses: Uses Google Gemini to generate natural-language responses based on retrieved context.
+
+Recruiter Lead Capture: Identifies visitors expressing professional or recruitment interest and records their email addresses when provided.
+
+Real-Time Telegram Notifications: Sends Telegram notifications when someone expresses interest in my profile, including their email address when available.
+
+Out-of-Scope Question Monitoring: Detects questions that cannot be answered using the information available in my portfolio knowledge base.
+
+Unknown Question Alerts: Sends Telegram notifications when visitors ask questions outside the assistant's provided knowledge, helping identify missing information and improve the knowledge base.
   
 
   Try My AI Assistant! [here](https://portfolio-ai-assistant-nlv1.onrender.com/)
