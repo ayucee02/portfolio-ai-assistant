@@ -14,6 +14,9 @@ Instead of navigating a traditional static portfolio, visitors can simply ask qu
 - **Lead Capture:** Records relevant recruiter interest and contact information.
 - **Unknown Question Tracking:** Keeps track of questions the assistant cannot confidently answer, helping improve the knowledge base.
 
+  [Try My AI Assistant](https://portfolio-ai-assistant-nlv1.onrender.com/)
+  Ask questions about my technical experience, AI projects, skills, and internship interests...
+
 ## 🛠️ Tech Stack
 
 | Component | Technology |
