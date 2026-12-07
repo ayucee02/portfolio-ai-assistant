@@ -131,6 +131,7 @@ Interested in Software Engineering, Backend Development, Artificial Intelligence
 
 - GitHub: [@ayucee02](https://github.com/ayucee02)
 - Portfolio Assistant: [Live Demo](https://portfolio-ai-assistant-nlv1.onrender.com/)
+- Notion link: (https://app.notion.com/p/Ayushi-AI-Portfolio-Assistant-42cd17f389b6805293b2ef182894e152?source=copy_link)
 
 ---
 
