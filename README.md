@@ -139,5 +139,6 @@ Interested in Software Engineering, Backend Development, Artificial Intelligence
 - Notion link: [My Portfolio](https://app.notion.com/p/Ayushi-AI-Portfolio-Assistant-42cd17f389b6805293b2ef182894e152?source=copy_link)
 
 ---
+<img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/0581434a-b7b7-47d1-adca-95434d608c8a" />
 
 *Built to make a developer portfolio more interactive, searchable, and conversational.*
