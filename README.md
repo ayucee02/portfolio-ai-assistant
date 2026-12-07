@@ -130,7 +130,7 @@ Indian Institute of Technology Delhi
 Interested in Software Engineering, Backend Development, Artificial Intelligence, and building AI-powered applications.
 
 - GitHub: [@ayucee02](https://github.com/ayucee02)
-- Portfolio Assistant: [Live Demo](https://portfolio-ai-assistant.onrender.com/)
+- Portfolio Assistant: [Live Demo](https://portfolio-ai-assistant-nlv1.onrender.com/)
 
 ---
 
